@@ -7,6 +7,7 @@ html, body {
     padding: 0;
     font-family: 'Roboto';
     color: #222;
+    position: relative;
 }
 
 /* typography */
@@ -82,11 +83,19 @@ Challenge:
     box-shadow: 0px 0px 6px 2px #666;
     background-color: #212529;
     color: whitesmoke;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right:0;
+    bottom:0;
+    margin: auto;
+    display: none;
 }
 
 .modal-inner{
     width: 290px;
     margin: 0 auto;
+    
 }
 
 .modal-inner-loading{
